@@ -1,0 +1,10 @@
+{
+  "name": "app-08",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "socket.io": "2.0.4",
+    "ws": "5.1.0",
+    "y18n": "3.2.1"
+  }
+}
